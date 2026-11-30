@@ -98,7 +98,7 @@ use kettle-ndjson's versioned `run_start`, `command_step`, and `summary` schema.
 
 ### Compatibility
 
-The gem's declared runtime compatibility floor is MRI Ruby 4.0.0+, with concordant releases of JRuby and TruffleRuby.
+The gem's declared runtime compatibility floor is MRI Ruby 4.0.0+.
 CI workflows and Appraisals are generated for MRI Ruby 4.0.0+.
 The current MRI CI lane runs on Linux and macOS.
 The test floor is configured by `ruby.test_minimum` in `.structuredmerge/kettle-jem.yml`.
