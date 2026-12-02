@@ -1,13 +1,4 @@
 {
-  "- other (2)\n- workflows (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        32,
-        58
-      ]
-    }
-  ],
   "- ruby: \"ruby\"\nappraisal: \"current\"": [
     {
       "file": ".github/workflows/current.yml",
