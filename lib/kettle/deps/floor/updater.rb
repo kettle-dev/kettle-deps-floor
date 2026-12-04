@@ -306,14 +306,13 @@ module Kettle
           return if holds.key?(name)
 
           current = record.fetch(:current_floor)
+          rewriting_pessimistic = !target_versions.key?(name) && !record[:pessimistic_range].nil?
           target = target_versions[name]
-          target ||= registry_target(record, current) if registry_updates
+          target ||= registry_target(record, current, rewriting_pessimistic: rewriting_pessimistic) if registry_updates
           return unless target && target > current
-          return unless target_compatible?(record, target)
+          return unless target_compatible?(record, target, rewriting_pessimistic: rewriting_pessimistic)
 
-          new_pessimistic = if target_versions.key?(name) || !record[:pessimistic_range]
-            nil
-          else
+          new_pessimistic = if rewriting_pessimistic
             pessimistic_requirement_for(target)
           end
           record.merge(
@@ -323,12 +322,15 @@ module Kettle
           )
         end
 
-        def registry_target(record, current)
+        def registry_target(record, current, rewriting_pessimistic: false)
           requirements = requirements_for_upgrade(current)
           versions = resolver.versions(record.fetch(:name), requirements: requirements)
           Array(versions).filter_map do |entry|
             version = entry[:number] || entry["number"]
-            Gem::Version.new(version.to_s) unless version.to_s.empty?
+            next if version.to_s.empty?
+
+            candidate = Gem::Version.new(version.to_s)
+            candidate if target_compatible?(record, candidate, rewriting_pessimistic: rewriting_pessimistic)
           end.max
         end
 
@@ -345,8 +347,10 @@ module Kettle
           end
         end
 
-        def target_compatible?(record, target)
-          fixed_constraints = record.fetch(:requirements).reject { |requirement| requirement.start_with?(">=") }
+        def target_compatible?(record, target, rewriting_pessimistic: false)
+          fixed_constraints = record.fetch(:requirements).reject do |requirement|
+            requirement.start_with?(">=") || (rewriting_pessimistic && requirement.start_with?("~>"))
+          end
           Gem::Requirement.new(*fixed_constraints).satisfied_by?(target)
         rescue ArgumentError
           false

@@ -28,6 +28,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Fixed
 
+- Allow `--upgrade major` registry updates in `Kettle::Deps::Floor::Updater` to cross existing pessimistic (`~>`) bounds that `apply_changes` rewrites (e.g., `"~> 1.0", ">= 1.0.0"` → `"~> 2.0", ">= 2.0.2"`), while still enforcing explicit hard upper bounds (like `< 4.0`) and selecting the highest compatible registry version instead of dropping the update when a higher incompatible major exists.
+
 ### Security
 
 ## [0.1.5] - 2026-12-04

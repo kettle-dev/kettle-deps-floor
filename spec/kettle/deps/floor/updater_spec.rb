@@ -346,4 +346,54 @@ RSpec.describe Kettle::Deps::Floor::Updater do
     expect(result.fetch(:planned_changes).first).to include(name: "example-runtime", new_floor: "1.0.9")
     expect(File.read(gemspec)).to eq(original)
   end
+
+  it "rewrites pessimistic bounds across major versions when upgrade is major" do
+    gemfile = File.join(@root, "templating.gemfile")
+    File.write(gemfile, %(gem "kettle-sponsors", "~> 1.0", ">= 1.0.0", require: false\n))
+    resolver = instance_double(Kettle::Deps::Floor::RegistryResolver)
+    allow(resolver).to receive(:versions).with("kettle-sponsors", requirements: [">= 1.0.0"]).and_return([
+      {"number" => "1.0.0"},
+      {"number" => "2.0.2"}
+    ])
+
+    result = described_class.new(
+      project_root: @root,
+      sources: ["templating.gemfile"],
+      resolver: resolver,
+      upgrade: "major",
+      write: true
+    ).run
+
+    expect(result.fetch(:updates)).to eq(1)
+    expect(result.fetch(:planned_changes).first).to include(
+      name: "kettle-sponsors",
+      current_pessimistic: "~> 1.0",
+      new_pessimistic: "~> 2.0",
+      current_floor: "1.0.0",
+      new_floor: "2.0.2"
+    )
+    expect(File.read(gemfile)).to eq(%(gem "kettle-sponsors", "~> 2.0", ">= 2.0.2", require: false\n))
+  end
+
+  it "still respects explicit upper bounds while picking the highest compatible registry version" do
+    gemspec = File.join(@root, "example.gemspec")
+    File.write(gemspec, %(spec.add_dependency("faraday", ">= 0.17.3", "< 4.0")\n))
+    resolver = instance_double(Kettle::Deps::Floor::RegistryResolver)
+    allow(resolver).to receive(:versions).with("faraday", requirements: [">= 0.17.3"]).and_return([
+      {"number" => "0.17.3"},
+      {"number" => "3.9.0"},
+      {"number" => "4.0.0"}
+    ])
+
+    result = described_class.new(
+      project_root: @root,
+      sources: ["*.gemspec"],
+      resolver: resolver,
+      upgrade: "major",
+      write: true
+    ).run
+
+    expect(result.fetch(:updates)).to eq(1)
+    expect(File.read(gemspec)).to eq(%(spec.add_dependency("faraday", ">= 3.9.0", "< 4.0")\n))
+  end
 end
