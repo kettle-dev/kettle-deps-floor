@@ -30,10 +30,10 @@ GEM
       bundler (>= 1.17.3)
       rake (>= 10)
       thor (>= 0.14)
-    appraisal2-rubocop (1.0.5)
-      appraisal2 (>= 3.2.6)
+    appraisal2-rubocop (1.0.6)
+      appraisal2 (>= 3.2.7)
       rubocop (>= 1.0)
-      version_gem (~> 1.1, >= 1.1.15)
+      version_gem (~> 1.1, >= 1.1.17)
     ast (2.4.3)
     ast-crispr (8.0.0)
       ast-merge (= 8.0.0)
@@ -615,6 +615,7 @@ PLATFORMS
   arm-linux-gnu
   arm-linux-musl
   arm64-darwin
+  ruby
   x86_64-darwin
   x86_64-linux
   x86_64-linux-gnu
@@ -675,7 +676,7 @@ CHECKSUMS
   anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
   appraisal2 (3.2.7) sha256=78f15c09a5feacf987128e12d5a85c1549c85b645e8b86819040a2da33cc39d8
-  appraisal2-rubocop (1.0.5) sha256=91db38e8585dc2b07491eee6c288764511a6c6a0a5d06c339c91ab6a4164bea8
+  appraisal2-rubocop (1.0.6) sha256=d3d42484ea336943c2c97eb4900540c98da6fb7a88f298eb48c7de74f1476ac3
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   ast-crispr (8.0.0) sha256=4efac152cf23df8f0cc14391ba5d2925bbba4d7a22cf0c2700d39af06b226110
   ast-crispr-markdown-markly (8.0.0) sha256=365b1a7a109136cd75f6bf9cdcfcbc60285011ccd1ff4a3d4c4f83aa5f6594f6
