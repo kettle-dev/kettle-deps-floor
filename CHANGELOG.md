@@ -28,9 +28,18 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Fixed
 
-- Allow `--upgrade major` registry updates in `Kettle::Deps::Floor::Updater` to cross existing pessimistic (`~>`) bounds that `apply_changes` rewrites (e.g., `"~> 1.0", ">= 1.0.0"` → `"~> 2.0", ">= 2.0.2"`), while still enforcing explicit hard upper bounds (like `< 4.0`) and selecting the highest compatible registry version instead of dropping the update when a higher incompatible major exists.
-
 ### Security
+
+## [0.1.6] - 2026-12-04
+
+- TAG: [v0.1.6][0.1.6t]
+- COVERAGE: 99.22% -- 380/383 lines in 5 files
+- BRANCH COVERAGE: 82.42% -- 136/165 branches in 5 files
+- 45.00% documented
+
+### Fixed
+
+- Allow `--upgrade major` registry updates in `Kettle::Deps::Floor::Updater` to cross existing pessimistic (`~>`) bounds that `apply_changes` rewrites (e.g., `"~> 1.0", ">= 1.0.0"` → `"~> 2.0", ">= 2.0.2"`), while still enforcing explicit hard upper bounds (like `< 4.0`) and selecting the highest compatible registry version instead of dropping the update when a higher incompatible major exists.
 
 ## [0.1.5] - 2026-12-04
 
@@ -256,7 +265,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Whitelist the gem itself for license-eye (it is unresolvable from the registry before first release) and commit a release-mode Gemfile.lock with checksums and no local path remotes.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...v0.1.6
+[0.1.6t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.6
 [0.1.5]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.4...v0.1.5
 [0.1.5t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.5
 [0.1.4]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.3...v0.1.4

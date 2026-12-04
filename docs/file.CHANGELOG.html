@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.6...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -83,6 +83,23 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 <h3 id="fixed">Fixed</h3>
 
 <h3 id="security">Security</h3>
+
+<h2 id="016---2026-12-04">
+<a href="https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...v0.1.6">0.1.6</a> - 2026-12-04</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.6">v0.1.6</a>
+</li>
+  <li>COVERAGE: 99.22% – 380/383 lines in 5 files</li>
+  <li>BRANCH COVERAGE: 82.42% – 136/165 branches in 5 files</li>
+  <li>45.00% documented</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>Allow <code>--upgrade major</code> registry updates in <code>Kettle::Deps::Floor::Updater</code> to cross existing pessimistic (<code>~&gt;</code>) bounds that <code>apply_changes</code> rewrites (e.g., <code>"~&gt; 1.0", "&gt;= 1.0.0"</code> → <code>"~&gt; 2.0", "&gt;= 2.0.2"</code>), while still enforcing explicit hard upper bounds (like <code>&lt; 4.0</code>) and selecting the highest compatible registry version instead of dropping the update when a higher incompatible major exists.</li>
+</ul>
 
 <h2 id="015---2026-12-04">
 <a href="https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.4...v0.1.5">0.1.5</a> - 2026-12-04</h2>
@@ -198,7 +215,7 @@ Vulnerability Reporting.</li>
   </li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>
@@ -353,7 +370,7 @@ use ClickGems instead of BestGems.</p>
   </li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-003 - StructuredMerge Git diff driver config now<br>
