@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.5] - 2026-12-04
+
+- TAG: [v0.1.5][0.1.5t]
+- COVERAGE: 99.21% -- 377/380 lines in 5 files
+- BRANCH COVERAGE: 82.21% -- 134/163 branches in 5 files
+- 45.00% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -48,17 +67,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.4] - 2026-11-28
 
@@ -241,7 +254,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Whitelist the gem itself for license-eye (it is unresolvable from the registry before first release) and commit a release-mode Gemfile.lock with checksums and no local path remotes.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.4...v0.1.5
+[0.1.5t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.5
 [0.1.4]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.3...v0.1.4
 [0.1.4t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.4
 [0.1.3]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.2...v0.1.3
