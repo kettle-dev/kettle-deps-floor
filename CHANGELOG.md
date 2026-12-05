@@ -22,13 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 12 project files since the last release:
-  - dependencies (9)
-  - other (3)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -36,6 +29,22 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.7] - 2026-12-04
+
+- TAG: [v0.1.7][0.1.7t]
+- COVERAGE: 99.22% -- 380/383 lines in 5 files
+- BRANCH COVERAGE: 82.42% -- 136/165 branches in 5 files
+- 45.00% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 12 project files since the last release:
+  - dependencies (9)
+  - other (3)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [0.1.6] - 2026-12-04
 
@@ -272,7 +281,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Whitelist the gem itself for license-eye (it is unresolvable from the registry before first release) and commit a release-mode Gemfile.lock with checksums and no local path remotes.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.6...v0.1.7
+[0.1.7t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.7
 [0.1.6]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...v0.1.6
 [0.1.6t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.6
 [0.1.5]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.4...v0.1.5
