@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 20 project files since the last release:
-  - dependencies (10)
-  - other (3)
-  - workflows (7)
-
-- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
-  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.8] - 2026-12-06
+
+- TAG: [v0.1.8][0.1.8t]
+- COVERAGE: 99.22% -- 380/383 lines in 5 files
+- BRANCH COVERAGE: 82.42% -- 136/165 branches in 5 files
+- 45.00% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 20 project files since the last release:
+  - dependencies (10)
+  - other (3)
+  - workflows (7)
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ## [0.1.7] - 2026-12-04
 
@@ -289,7 +298,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Whitelist the gem itself for license-eye (it is unresolvable from the registry before first release) and commit a release-mode Gemfile.lock with checksums and no local path remotes.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.8...HEAD
+[0.1.8]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.7...v0.1.8
+[0.1.8t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.8
 [0.1.7]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.6...v0.1.7
 [0.1.7t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.7
 [0.1.6]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.5...v0.1.6
