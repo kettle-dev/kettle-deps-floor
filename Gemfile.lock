@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    kettle-deps-floor (0.1.9)
+    kettle-deps-floor (0.1.10)
       kettle-changelog (~> 1.0, >= 1.0.29)
       kettle-dev (~> 3.1, >= 3.1.49)
       kettle-ndjson (~> 0.1, >= 0.1.27)
@@ -739,7 +739,7 @@ CHECKSUMS
   json (3.3.0) sha256=94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a
   json-merge (8.0.4) sha256=456e9da5c334e79f7b3b46bb0b67b05e9296e4ee2ec115566db58b06768fc1fa
   kettle-changelog (1.0.29) sha256=3e2674abf362d907bd7d29bbfaadbb95fbe117c5a2b32d5bad1a2aa1518c6230
-  kettle-deps-floor (0.1.9)
+  kettle-deps-floor (0.1.10)
   kettle-dev (3.1.49) sha256=624383477ebf54115473ef93df93b76d54b3ab6dac5ece2d75a78a6082ec4ae6
   kettle-family (1.3.81) sha256=edf07025709fd3f72e36b34bd2ee60374926c8f3bd827986a8e2d22dcc0ab983
   kettle-gha-pins (0.3.27) sha256=7a66ea4092e1a4c777c3a7f8830e8d71eaf0ed7cc775d1488de92a2c4fc80627
