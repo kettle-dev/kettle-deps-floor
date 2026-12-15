@@ -22,16 +22,29 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.10] - 2026-12-15
+
+- TAG: [v0.1.10][0.1.10t]
+- COVERAGE: 99.22% -- 380/383 lines in 5 files
+- BRANCH COVERAGE: 82.42% -- 136/165 branches in 5 files
+- 45.00% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 14 project files since the last release:
   - dependencies (8)
   - documentation (2)
   - other (4)
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -44,8 +57,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.1.9] - 2026-12-12
 
@@ -359,7 +370,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Whitelist the gem itself for license-eye (it is unresolvable from the registry before first release) and commit a release-mode Gemfile.lock with checksums and no local path remotes.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.9...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.9...v0.1.10
+[0.1.10t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.10
 [0.1.9]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.8...v0.1.9
 [0.1.9t]: https://github.com/kettle-dev/kettle-deps-floor/releases/tag/v0.1.9
 [0.1.8]: https://github.com/kettle-dev/kettle-deps-floor/compare/v0.1.7...v0.1.8
